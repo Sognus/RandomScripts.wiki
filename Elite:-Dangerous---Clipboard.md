@@ -1,8 +1,8 @@
 This script allows you to automatically cycle through systems calculated by [Neutron route plotter](https://www.spansh.co.uk/plotter/). 
 
 ### Requirements:
-Python 3.6 (or newer) installed
-Windows 10 (older versions not confirmed
+- Python 3.6 (or newer) installed
+- Windows 10 (older versions not confirmed)
 
 ### Autoclipboard
 - Feature that automatically stores value in system's clipboard
@@ -24,4 +24,7 @@ Windows 10 (older versions not confirmed
 | Ctrl + Num4                 | Move to previous value in list   | 
 | Ctrl + Num6 | Move to next value in list           | 
 | Ctrl + Num5  | Toggle autoclipboard            |
+
+### [Video](https://www.youtube.com/watch?v=b8U63obSjTI) 
+
 
